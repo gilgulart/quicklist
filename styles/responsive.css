@@ -1,0 +1,38 @@
+@media (min-width: 768px){
+    .container{
+        display: flex;
+        flex-direction: column;
+
+        margin-left: 30%;
+    }
+
+    h1 {
+        margin-bottom: 2rem;
+    }
+
+    .add-item{
+        display: inline;
+    }
+
+    .add-item input{
+        padding: 1rem;
+        max-width: 450px;
+
+        max-height: 44px;
+    }
+
+    .add-item button {
+        max-width: 160px;
+        max-height: 44px;
+    }
+
+    .shopping-item {
+        max-width: 627px;
+    }
+
+    .alert {
+        max-width: 627px;
+    }
+    
+}
+

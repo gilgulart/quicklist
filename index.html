@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/index.css" />
+    <title>Lista de compras</title>
+  </head>
+  <body>
+    <header>
+      <img src="assets/logo.png" alt="logotipo quicklist" />
+    </header>
+
+    <div class="container">
+      <nav>
+        <a href="#">
+            <p><- Voltar</p>
+        </a>
+      </nav>
+
+      <main>
+        <h1>Compras da Semana</h1>
+
+        <form action="" method="post" class="add-item">
+          <input
+            type="text"
+            name="add-item"
+            id="input-item"
+            placeholder="Adicione um novo item"
+          />
+          <button type="submit">Adicionar item</button>
+        </form>
+      </main>
+
+      <section class="shopping-list">
+        <!-- <div class="shopping-item">
+          <div class="item-info">
+            <input type="checkbox" id="item-1" />
+
+            <label for="item-1">Pão de forma</label>
+          </div>
+
+          <button type="button" class="trash" aria-label="Excluir item">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              width="24"
+              height="24"
+              color="currentColor"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.5"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M18.8516 16.3743L19.5 6H4.5L5.14839 16.3743C5.315 19.0401 5.39831 20.373 6.26426 21.1865C7.13021 22 8.46571 22 11.1367 22H12.8633C15.5343 22 16.8698 22 17.7357 21.1865C18.6017 20.373 18.685 19.0401 18.8516 16.3743Z"
+              ></path>
+              <path
+                d="M15.5 6H21M15.5 6L15.3721 4.97683C15.1595 3.2762 13.7139 2 12 2C10.2861 2 8.84047 3.2762 8.6279 4.97683L8.5 6M15.5 6H8.5M3 6H8.5"
+              ></path>
+              <path d="M9.5 11V17M14.5 11V17"></path>
+            </svg>
+          </button>
+        </div> -->
+      </section>
+      
+      <div class="alert" id="alert" hidden>
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        color="currentColor"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M13.5 12.5V5.5C13.5 4.67157 12.8284 4 12 4C11.1716 4 10.5 4.67157 10.5 5.5V12.5C10.5 13.3284 11.1716 14 12 14C12.8284 14 13.5 13.3284 13.5 12.5Z"
+        ></path>
+        <path
+          d="M12 20C12.8284 20 13.5 19.3284 13.5 18.5C13.5 17.6716 12.8284 17 12 17C11.1716 17 10.5 17.6716 10.5 18.5C10.5 19.3284 11.1716 20 12 20Z"
+        ></path>
+      </svg>
+      <span>O item foi removido da lista</span>
+      <button type="button" id="skip-alert">
+
+          <svg
+        xmlns="http://www.w3.org/2000/svg"
+        viewBox="0 0 24 24"
+        width="24"
+        height="24"
+        color="currentColor"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M18 6L12 12M12 12L6 18M12 12L18 18M12 12L6 6"></path>
+    </svg>
+</button>
+</div>
+</div>
+<script src="./handleItems.js"></script>
+  </body>
+</html>

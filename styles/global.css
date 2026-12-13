@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 16px;
+    font-family: "Inter", sans-serif;
+}
+
+:root {
+    --bg-primary: #f4f5fb;
+    --bg-secondary: #ffffff;
+
+    --brand: #ca3884;
+    --brand-hover: #a52c6b;
+    --danger: #c93847;
+
+    --text-primary: #080b12;
+    --text-secondary: #374151;
+    --text-tertiary: #9CA3AF;
+    --always-white: #ffffff;
+
+    --border-primary: #d1d5db;
+    --border-secondary: #b9c2d0;
+
+    --title: 700 24px/32px 'Inter';
+    --label: 500 12px/20px 'Inter';
+    --paragraph: 400 16px/20px 'Inter';
+    --link: 400 14px/16px 'Inter'; 
+
+}
+.container {
+     display: flex;
+     flex-direction: column;
+     margin: 2.8rem;
+}
+
+a { 
+    text-decoration: none;
+    color: var(--brand);
+}
